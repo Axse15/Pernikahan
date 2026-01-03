@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025611589313",
+    "project_id": "kondangan-app",
+    "storage_bucket": "kondangan-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025611589313:android:a2c41bc0ea05f45a519640",
+        "android_client_info": {
+          "package_name": "com.example.tamu_kondangan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDzsanPkR2xYNasM0XF5Ldn_wFHQM7KSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
